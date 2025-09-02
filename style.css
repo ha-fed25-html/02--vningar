@@ -1,0 +1,27 @@
+body {
+	background-color: rgb(237, 237, 237);
+}
+
+.sju-a {
+	border: 3px solid darkgreen;
+	background-color: lightgreen;
+	width: 3em;
+	height: 3em;
+	margin-bottom: 1em;
+}
+
+.sju-b > * {
+	background-color: gray;
+	height: 1em;
+	margin-bottom: 0.3em;
+}
+.sju-b-1 { width: 5em; }
+.sju-b-2 { width: 7em; }
+.sju-b-3 { width: 6em; }
+
+.sju-c {
+	border: 3px solid brown;
+	border-top-right-radius: 1.3em;
+	background-color: rgb(232, 228, 206);
+	height: 2em;
+}
