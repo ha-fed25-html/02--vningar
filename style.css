@@ -2,12 +2,16 @@ body {
 	background-color: rgb(237, 237, 237);
 }
 
+.figure {
+	margin-top: 0.5em;
+	margin-bottom: 0.5em;
+}
+
 .sju-a {
 	border: 3px solid darkgreen;
 	background-color: lightgreen;
 	width: 3em;
 	height: 3em;
-	margin-bottom: 1em;
 }
 
 .sju-b > * {
@@ -24,4 +28,75 @@ body {
 	border-top-right-radius: 1.3em;
 	background-color: rgb(232, 228, 206);
 	height: 2em;
+}
+
+
+.sju-d {
+	width: 2em;
+	height: 2em;
+	background-color: beige;
+	border-width: 1em;
+	border-style: solid;
+	border-left-color: orange;
+	border-top-color: rgb(143, 207, 143);
+	border-right-color: rgb(193, 13, 193);
+	border-bottom-color: rgb(39, 39, 177);
+}
+
+.sju-e {
+	.top, .bottom {
+		width: 4em;
+	}
+	.top {
+		height: 2em;
+		background-color: rgb(113, 105, 232);
+		border: 2px dashed black;
+		border-bottom: none;
+		border-top-left-radius: 99em;
+		border-top-right-radius: 99em;
+	}
+	.bottom {
+		height: 2em;
+		background-color: rgb(82, 74, 193);
+		border: 2px solid black;
+		border-bottom-left-radius: 0.6em;
+		border-bottom-right-radius: 0.6em;
+	}
+}
+
+
+.sju-g {
+	border: 2px solid hotpink;
+	padding: 1em;
+	width: 4em;
+	height: 4em;
+	/* display: inline-block; */
+	border-radius: 0.3em;
+}
+.sju-g > .sun {
+	background-color: hotpink;
+	height: 2em;
+	width: 2em;
+	margin: 1em;
+	/* margin: auto; */
+	border-radius: 0.7em;
+}
+
+
+
+.box {
+	background-color: rgb(35, 143, 35);
+	padding: 0.4em;
+	display: flex;
+	flex-direction: row;
+}
+.box > * {
+	border: 1px solid black;
+	margin: 0.4em;
+	padding: 0.2em;
+	background-color: rgb(218, 218, 97);
+	flex-grow: 1;
+}
+.double {
+	flex-grow: 2;
 }
